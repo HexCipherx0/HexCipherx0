@@ -6,9 +6,7 @@ CYBERSECURITY | ETHICAL HACKING
 
 👨‍💻 ABOUT ME
 
-Cybersecurity enthusiast focused on Ethical Hacking, Security Operations and Network Defense.
-
-With approximately 10 years of Linux experience, I am expanding my technical expertise through Python programming, cybersecurity training and hands-on laboratory environments.
+Focused on Ethical Hacking, Security Operations and Network Defense.
 
 My goal is to understand, analyze and secure modern IT infrastructures.
 
