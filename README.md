@@ -1,12 +1,18 @@
-CYBERSECURITY | ETHICAL HACKING
+🔐 CYBERSECURITY | ETHICAL HACKING
 
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast;Ethical+Hacking+%7C+Linux+%7C+Python;Security+Operations+%7C+Network+Security;Learn.+Build.+Analyze.+Secure." /><br/><img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff99?style=for-the-badge&logo=kalilinux&logoColor=black" />
-<img src="https://img.shields.io/badge/OS-Linux-black?style=for-the-badge&logo=linux" />
-<img src="https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></div>---
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=650&lines=Cybersecurity+%7C+Ethical+Hacking;Linux+%7C+Python+%7C+Network+Security;Security+Operations+%7C+Threat+Detection;Learn.+Build.+Analyze.+Secure." />
+  <br/>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00ff99?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OS-Linux-black?style=for-the-badge&logo=linux" />
+  <img src="https://img.shields.io/badge/Code-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</div>---
 
 👨‍💻 ABOUT ME
 
-Focused on Ethical Hacking, Security Operations and Network Defense.
+Cybersecurity practitioner focused on Ethical Hacking, Security Operations and Network Defense.
+
+With approximately 10 years of Linux experience, I am expanding my technical expertise through Python programming, cybersecurity training and hands-on laboratory environments.
 
 My goal is to understand, analyze and secure modern IT infrastructures.
 
@@ -16,7 +22,7 @@ My goal is to understand, analyze and secure modern IT infrastructures.
 
 <div align="center">Operating Systems
 
-<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,bash" />Programming & Development
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,bash" />Programming & Development
 
 <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />Security & Networking
 
@@ -40,8 +46,8 @@ My goal is to understand, analyze and secure modern IT infrastructures.
 🎓 TRAINING & CERTIFICATIONS
 
 - Ethical Hacking Essentials (EHE)
-- Certified Ethical Hacker (CEH) – Learning Path
-- CompTIA Security+ – Learning Path
+- Certified Ethical Hacker (CEH) 
+- CompTIA Security+ 
 
 ---
 
@@ -56,15 +62,24 @@ Linux Log Analyzer| Security event analysis
 Security Auditor| Linux system auditing
 SOC Toolkit| Security monitoring tools
 
-Projects are progressively developed and documented.
+Projects are progressively developed, tested and documented.
 
 ---
 
 📊 GITHUB STATISTICS
 
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true" /><br/><img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=chartreuse-dark&hide_border=true" /></div>---
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HexCipherx0&show_icons=true&theme=chartreuse-dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HexCipherx0&layout=compact&theme=chartreuse-dark&hide_border=true" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=H3xC1pherx0&theme=chartreuse-dark&hide_border=true" />
+</div>---
 
 <div align="center">"THINK LIKE AN ATTACKER. DEFEND LIKE A PROFESSIONAL."
 
 <img src="https://img.shields.io/badge/LEARN-BUILD-00FF99?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ANALYZE-SECURE-black?style=for-the-badge" /></div>
+<img src="https://img.shields.io/badge/ANALYZE-SECURE-black?style=for-the-badge" /></div>---
+
+🐍 CONTRIBUTION ACTIVITY
+
+<div align="center"><img src="https://raw.githubusercontent.com/HexCipherx0/HexCipherx0/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" /></div>
